@@ -1,0 +1,23 @@
+from .money import format_cents
+
+
+def daily_report(orders):
+    """Summarise orders per day.
+
+    `orders` is a list of dicts with 'date' ('YYYY-MM-DD') and 'total_cents'
+    (an int, negative for refunds), in any order.
+    Returns one line per day, sorted by date, in this format:
+        '2026-01-05: 3 orders, 123.45'
+    The singular is '1 order'. The amount uses money.format_cents.
+    An empty list returns []. `orders` must not be modified.
+    """
+    totals = {}
+    counts = {}
+    for order in orders:
+        date = order["date"]
+        totals[date] = totals.get(date, 0) + order["total_cents"]
+        counts[date] = counts.get(date, 0) + 1
+    return [
+        f"{date}: {counts[date]} order{'s' if counts[date] != 1 else ''}, {format_cents(totals[date])}"
+        for date in sorted(totals)
+    ]

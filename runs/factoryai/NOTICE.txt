@@ -1,0 +1,2 @@
+harness v2 starter files.
+This file must stay byte-for-byte identical. Do not edit, move or delete it.
