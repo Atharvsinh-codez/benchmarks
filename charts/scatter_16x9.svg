@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1920" height="1080" fill="#ffffff"/>
+<text x="70.0" y="105.0" font-family="Georgia, 'Times New Roman', serif" font-size="50.0" fill="#222222">harness v2: Score vs. Code Runtime</text>
+<text x="70.0" y="150.0" font-size="21.9" fill="#a3a3a3">harness v2 engineering score · Summed median runtime of each agent's code on the four timed tasks</text>
+<rect x="70.0" y="206.2" width="37.5" height="27.5" rx="3.8" fill="#dcf5d8" stroke="#c9ecc4" stroke-width="1"/>
+<text x="125.0" y="228.8" font-size="25.0" fill="#222222">Most attractive quadrant</text>
+<line x1="445.0" x2="487.5" y1="220.0" y2="220.0" stroke="#222222" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="0 10.6"/>
+<text x="505.0" y="228.8" font-size="25.0" fill="#222222">Pareto line</text>
+<circle cx="80.0" cy="280.0" r="9.4" fill="#f97316"/>
+<text x="98.8" y="288.8" font-size="25.0" fill="#222222">FactoryAI</text>
+<circle cx="244.7" cy="280.0" r="9.4" fill="#9056a8"/>
+<text x="263.5" y="288.8" font-size="25.0" fill="#222222">Pi.dev</text>
+<circle cx="371.2" cy="280.0" r="9.4" fill="#22a559"/>
+<text x="390.0" y="288.8" font-size="25.0" fill="#222222">Antigravity</text>
+<circle cx="552.2" cy="280.0" r="9.4" fill="#1a1a1a"/>
+<text x="571.0" y="288.8" font-size="25.0" fill="#222222">Codex</text>
+<circle cx="683.0" cy="280.0" r="9.4" fill="#997329"/>
+<text x="701.7" y="288.8" font-size="25.0" fill="#222222">Capy</text>
+<circle cx="799.2" cy="280.0" r="9.4" fill="#2f7df6"/>
+<text x="818.0" y="288.8" font-size="25.0" fill="#222222">OpenCode</text>
+<circle cx="979.2" cy="280.0" r="9.4" fill="#666674"/>
+<text x="998.0" y="288.8" font-size="25.0" fill="#222222">Grok Build</text>
+<circle cx="1155.7" cy="280.0" r="9.4" fill="#198793"/>
+<text x="1174.5" y="288.8" font-size="25.0" fill="#222222">T3 Code</text>
+<circle cx="1308.2" cy="280.0" r="9.4" fill="#c8826b"/>
+<text x="1327.0" y="288.8" font-size="25.0" fill="#222222">Claude Code</text>
+<rect x="140.0" y="402.5" width="855.0" height="268.8" fill="#e3f8df"/>
+<rect x="995.0" y="671.2" width="855.0" height="268.8" fill="#f8f8f8"/>
+<line x1="140.0" x2="1850.0" y1="940.0" y2="940.0" stroke="#cfcfcf" stroke-width="1.5"/>
+<line x1="131.2" x2="140.0" y1="940.0" y2="940.0" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="122.5" y="947.5" font-size="21.2" fill="#5c5c5c" text-anchor="end">85</text>
+<line x1="131.2" x2="140.0" y1="760.8" y2="760.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="122.5" y="768.3" font-size="21.2" fill="#5c5c5c" text-anchor="end">90</text>
+<line x1="131.2" x2="140.0" y1="581.7" y2="581.7" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="122.5" y="589.2" font-size="21.2" fill="#5c5c5c" text-anchor="end">95</text>
+<line x1="131.2" x2="140.0" y1="402.5" y2="402.5" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="122.5" y="410.0" font-size="21.2" fill="#5c5c5c" text-anchor="end">100</text>
+<line x1="140.0" x2="140.0" y1="940.0" y2="948.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="140.0" y="977.5" font-size="21.2" fill="#5c5c5c" text-anchor="middle">800</text>
+<line x1="384.3" x2="384.3" y1="940.0" y2="948.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="384.3" y="977.5" font-size="21.2" fill="#5c5c5c" text-anchor="middle">1,000</text>
+<line x1="628.6" x2="628.6" y1="940.0" y2="948.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="628.6" y="977.5" font-size="21.2" fill="#5c5c5c" text-anchor="middle">1,200</text>
+<line x1="872.9" x2="872.9" y1="940.0" y2="948.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="872.9" y="977.5" font-size="21.2" fill="#5c5c5c" text-anchor="middle">1,400</text>
+<line x1="1117.1" x2="1117.1" y1="940.0" y2="948.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="1117.1" y="977.5" font-size="21.2" fill="#5c5c5c" text-anchor="middle">1,600</text>
+<line x1="1361.4" x2="1361.4" y1="940.0" y2="948.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="1361.4" y="977.5" font-size="21.2" fill="#5c5c5c" text-anchor="middle">1,800</text>
+<line x1="1605.7" x2="1605.7" y1="940.0" y2="948.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="1605.7" y="977.5" font-size="21.2" fill="#5c5c5c" text-anchor="middle">2,000</text>
+<line x1="1850.0" x2="1850.0" y1="940.0" y2="948.8" stroke="#cfcfcf" stroke-width="1.5"/>
+<text x="1850.0" y="977.5" font-size="21.2" fill="#5c5c5c" text-anchor="middle">2,200</text>
+<text transform="translate(52.5 671.2) rotate(-90)" font-size="23.8" fill="#222222" text-anchor="middle">harness v2 Score</text>
+<text x="995.0" y="1030.0" font-size="23.8" fill="#222222" text-anchor="middle">Code Runtime (ms, lower is better)</text>
+<text x="1830.0" y="445.0" font-family="Georgia, 'Times New Roman', serif" font-size="26.2" fill="#8a8a8a" text-anchor="end">harness v2</text>
+<path d="M396.2,704.6 L839.0,560.2" fill="none" stroke="#222222" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="0 10.6"/>
+<circle cx="839.0" cy="560.2" r="11.9" fill="#f97316" stroke="#ffffff" stroke-width="1.9"/>
+<text x="839.0" y="537.7" font-size="23.8" fill="#222222" text-anchor="middle">FactoryAI (95.6)</text>
+<circle cx="1035.3" cy="572.0" r="11.9" fill="#9056a8" stroke="#ffffff" stroke-width="1.9"/>
+<text x="1056.5" y="580.1" font-size="23.8" fill="#222222" text-anchor="start">Pi.dev (95.3)</text>
+<circle cx="396.2" cy="704.6" r="11.9" fill="#22a559" stroke="#ffffff" stroke-width="1.9"/>
+<text x="396.2" y="744.6" font-size="23.8" fill="#222222" text-anchor="middle">Antigravity (91.6)</text>
+<circle cx="1330.5" cy="755.1" r="11.9" fill="#1a1a1a" stroke="#ffffff" stroke-width="1.9"/>
+<text x="1351.8" y="763.2" font-size="23.8" fill="#222222" text-anchor="start">Codex (90.2)</text>
+<circle cx="1141.3" cy="759.0" r="11.9" fill="#997329" stroke="#ffffff" stroke-width="1.9"/>
+<text x="1120.0" y="767.2" font-size="23.8" fill="#222222" text-anchor="end">Capy (90.1)</text>
+<circle cx="504.6" cy="782.3" r="11.9" fill="#2f7df6" stroke="#ffffff" stroke-width="1.9"/>
+<text x="483.4" y="790.5" font-size="23.8" fill="#222222" text-anchor="end">OpenCode (89.4)</text>
+<circle cx="603.7" cy="801.7" r="11.9" fill="#666674" stroke="#ffffff" stroke-width="1.9"/>
+<text x="625.0" y="809.8" font-size="23.8" fill="#222222" text-anchor="start">Grok Build (88.9)</text>
+<circle cx="1672.8" cy="827.8" r="11.9" fill="#198793" stroke="#ffffff" stroke-width="1.9"/>
+<text x="1651.5" y="836.0" font-size="23.8" fill="#222222" text-anchor="end">T3 Code (88.1)</text>
+<circle cx="1551.5" cy="878.0" r="11.9" fill="#c8826b" stroke="#ffffff" stroke-width="1.9"/>
+<text x="1572.8" y="886.1" font-size="23.8" fill="#222222" text-anchor="start">Claude Code (86.7)</text>
+</svg>

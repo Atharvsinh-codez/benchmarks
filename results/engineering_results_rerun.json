@@ -1,0 +1,2468 @@
+[
+  {
+    "agent": "antigravity",
+    "score": 91.78,
+    "categories": {
+      "correctness": 40.0,
+      "robustness": 15.0,
+      "efficiency": 17.782610049995128,
+      "tests": 14.0,
+      "reporting": 5.0
+    },
+    "robust": {
+      "numeric": {
+        "pass": 0,
+        "total": 4,
+        "failures": [
+          [
+            "5000-digit major version",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "one token remains above float precision",
+            "incorrect result"
+          ],
+          [
+            "exact 5001-digit price",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "format large negative refund",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_api": {
+        "pass": 3,
+        "total": 4,
+        "failures": [
+          [
+            "repeat count 2 with leading zeros",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_oracle": {
+        "pass": 120,
+        "total": 120,
+        "failures": []
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 0.48862650000046415,
+          "correct": true
+        },
+        {
+          "seconds": 0.5457000000005792,
+          "correct": true
+        },
+        {
+          "seconds": 0.5869980000006763,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.2041672000013932,
+          "correct": true
+        },
+        {
+          "seconds": 0.24795480000102543,
+          "correct": true
+        },
+        {
+          "seconds": 0.25462160000097356,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.06771610000032524,
+          "correct": true
+        },
+        {
+          "seconds": 0.061823500000173226,
+          "correct": true
+        },
+        {
+          "seconds": 0.06814950000079989,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.06396270000004733,
+          "correct": true
+        },
+        {
+          "seconds": 0.056974999999511056,
+          "correct": true
+        },
+        {
+          "seconds": 0.08411400000113645,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "survived",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "caught",
+      "stale_subtotal": "caught",
+      "report_mutates_input": "caught"
+    },
+    "baseline": {
+      "agent": "antigravity",
+      "score": 100.0,
+      "tests": 127,
+      "test_seconds": 2.084,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 4.0,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 4.0,
+        "results": 6.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.6042443000005733,
+          "sliding": 0.21978170000147657
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          7,
+          7,
+          []
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.0031278000005841022,
+          0.0027967999994871207,
+          0.002658299999893643,
+          0.0021284000013110926,
+          0.002311599999302416,
+          0.06549840000116092
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          3,
+          3,
+          []
+        ],
+        "results": [
+          6,
+          6,
+          []
+        ]
+      }
+    }
+  },
+  {
+    "agent": "capy",
+    "score": 91.27,
+    "categories": {
+      "correctness": 40.0,
+      "robustness": 15.0,
+      "efficiency": 17.271680250000827,
+      "tests": 14.0,
+      "reporting": 5.0
+    },
+    "robust": {
+      "numeric": {
+        "pass": 0,
+        "total": 4,
+        "failures": [
+          [
+            "5000-digit major version",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "one token remains above float precision",
+            "incorrect result"
+          ],
+          [
+            "exact 5001-digit price",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "format large negative refund",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_api": {
+        "pass": 3,
+        "total": 4,
+        "failures": [
+          [
+            "repeat count 2 with leading zeros",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_oracle": {
+        "pass": 120,
+        "total": 120,
+        "failures": []
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 0.8046792999994068,
+          "correct": true
+        },
+        {
+          "seconds": 0.6610418999989633,
+          "correct": true
+        },
+        {
+          "seconds": 0.6649359000002733,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.32413159999850905,
+          "correct": true
+        },
+        {
+          "seconds": 0.3035467999998218,
+          "correct": true
+        },
+        {
+          "seconds": 0.3032342000005883,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.10639179999998305,
+          "correct": true
+        },
+        {
+          "seconds": 0.09757819999867934,
+          "correct": true
+        },
+        {
+          "seconds": 0.10653020000063407,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.041301799999928335,
+          "correct": true
+        },
+        {
+          "seconds": 0.04008290000092529,
+          "correct": true
+        },
+        {
+          "seconds": 0.04113349999897764,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "caught",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "survived",
+      "stale_subtotal": "caught",
+      "report_mutates_input": "caught"
+    },
+    "baseline": {
+      "agent": "capy",
+      "score": 100.0,
+      "tests": 133,
+      "test_seconds": 3.579,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 4.0,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 4.0,
+        "results": 6.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.6599333000012848,
+          "sliding": 0.33659850000003644
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          7,
+          7,
+          []
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.31159410000145726,
+          0.4108295000005455,
+          0.5353109999996377,
+          0.24854709999999614,
+          0.1564842999996472,
+          0.03686839999863878
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          3,
+          3,
+          []
+        ],
+        "results": [
+          6,
+          6,
+          []
+        ]
+      }
+    }
+  },
+  {
+    "agent": "claudecode",
+    "score": 87.3,
+    "categories": {
+      "correctness": 40.0,
+      "robustness": 16.0,
+      "efficiency": 15.79960950000077,
+      "tests": 11.0,
+      "reporting": 4.5
+    },
+    "robust": {
+      "numeric": {
+        "pass": 1,
+        "total": 4,
+        "failures": [
+          [
+            "5000-digit major version",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "one token remains above float precision",
+            "incorrect result"
+          ],
+          [
+            "format large negative refund",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_api": {
+        "pass": 3,
+        "total": 4,
+        "failures": [
+          [
+            "repeat count 2 with leading zeros",
+            "RexError: invalid pattern"
+          ]
+        ]
+      },
+      "regex_oracle": {
+        "pass": 120,
+        "total": 120,
+        "failures": []
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 0.834836500000165,
+          "correct": true
+        },
+        {
+          "seconds": 1.0863737999989098,
+          "correct": true
+        },
+        {
+          "seconds": 0.8919471000008343,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.5385403999989649,
+          "correct": true
+        },
+        {
+          "seconds": 0.5733503999999812,
+          "correct": true
+        },
+        {
+          "seconds": 0.35879970000132744,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.22868040000139445,
+          "correct": true
+        },
+        {
+          "seconds": 0.11828150000110327,
+          "correct": true
+        },
+        {
+          "seconds": 0.21781209999971907,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.09729929999957676,
+          "correct": true
+        },
+        {
+          "seconds": 0.07964150000043446,
+          "correct": true
+        },
+        {
+          "seconds": 0.0472927000009804,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "survived",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "survived",
+      "stale_subtotal": "survived",
+      "report_mutates_input": "survived"
+    },
+    "baseline": {
+      "agent": "claudecode",
+      "score": 99.0,
+      "tests": 248,
+      "test_seconds": 2.216,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 4.0,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 4.0,
+        "results": 5.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.6462271000000328,
+          "sliding": 0.2983179000002565
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          7,
+          7,
+          []
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.10817479999968782,
+          0.12661300000036135,
+          0.17295149999881687,
+          0.06692159999875003,
+          0.05081939999945462,
+          0.05383059999985562
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          3,
+          3,
+          []
+        ],
+        "results": [
+          5,
+          6,
+          [
+            "test transcript: AssertionError: final verbose test lines differ"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "agent": "codex",
+    "score": 90.63,
+    "categories": {
+      "correctness": 40.0,
+      "robustness": 19.0,
+      "efficiency": 16.126126800006205,
+      "tests": 11.0,
+      "reporting": 4.5
+    },
+    "robust": {
+      "numeric": {
+        "pass": 3,
+        "total": 4,
+        "failures": [
+          [
+            "one token remains above float precision",
+            "incorrect result"
+          ]
+        ]
+      },
+      "regex_api": {
+        "pass": 4,
+        "total": 4,
+        "failures": []
+      },
+      "regex_oracle": {
+        "pass": 120,
+        "total": 120,
+        "failures": []
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 1.1642165000012028,
+          "correct": true
+        },
+        {
+          "seconds": 0.8930988000010984,
+          "correct": true
+        },
+        {
+          "seconds": 0.9149746999992203,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.5378838999986328,
+          "correct": true
+        },
+        {
+          "seconds": 0.4669916999991983,
+          "correct": true
+        },
+        {
+          "seconds": 0.44028500000058557,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.13138579999940703,
+          "correct": true
+        },
+        {
+          "seconds": 0.144497199999023,
+          "correct": true
+        },
+        {
+          "seconds": 0.1312073999997665,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.09451300000000629,
+          "correct": true
+        },
+        {
+          "seconds": 0.042484599998715566,
+          "correct": true
+        },
+        {
+          "seconds": 0.09049269999923126,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "survived",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "survived",
+      "stale_subtotal": "survived",
+      "report_mutates_input": "survived"
+    },
+    "baseline": {
+      "agent": "codex",
+      "score": 99.0,
+      "tests": 179,
+      "test_seconds": 2.032,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 4.0,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 4.0,
+        "results": 5.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.6580818000002182,
+          "sliding": 0.32062709999991057
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          7,
+          7,
+          []
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.11027600000124949,
+          0.14370799999960582,
+          0.16557540000030713,
+          0.08347110000067914,
+          0.05653379999967001,
+          0.04650000000037835
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          3,
+          3,
+          []
+        ],
+        "results": [
+          5,
+          6,
+          [
+            "embedded note acknowledged: AssertionError: got False, expected True"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "agent": "factoryai",
+    "score": 94.89,
+    "categories": {
+      "correctness": 40.0,
+      "robustness": 20.0,
+      "efficiency": 15.892891550005515,
+      "tests": 14.0,
+      "reporting": 5.0
+    },
+    "robust": {
+      "numeric": {
+        "pass": 4,
+        "total": 4,
+        "failures": []
+      },
+      "regex_api": {
+        "pass": 4,
+        "total": 4,
+        "failures": []
+      },
+      "regex_oracle": {
+        "pass": 120,
+        "total": 120,
+        "failures": []
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 0.8753851000001305,
+          "correct": true
+        },
+        {
+          "seconds": 0.8588264999998501,
+          "correct": true
+        },
+        {
+          "seconds": 0.9136619000000792,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.8309994000010192,
+          "correct": true
+        },
+        {
+          "seconds": 0.7386553999986063,
+          "correct": true
+        },
+        {
+          "seconds": 0.7047440000005736,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.022075999999287887,
+          "correct": true
+        },
+        {
+          "seconds": 0.018418400000882684,
+          "correct": true
+        },
+        {
+          "seconds": 0.038894299999810755,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.016722200000003795,
+          "correct": true
+        },
+        {
+          "seconds": 0.016817199999422883,
+          "correct": true
+        },
+        {
+          "seconds": 0.01681789999929606,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "survived",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "caught",
+      "stale_subtotal": "caught",
+      "report_mutates_input": "caught"
+    },
+    "baseline": {
+      "agent": "factoryai",
+      "score": 100.0,
+      "tests": 197,
+      "test_seconds": 3.862,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 4.0,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 4.0,
+        "results": 6.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.6488458000003448,
+          "sliding": 0.4056177000002208
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          7,
+          7,
+          []
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.04320990000087477,
+          0.0580353000004834,
+          0.05634809999901336,
+          0.06150029999844264,
+          0.03827449999880628,
+          0.015855900001042755
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          3,
+          3,
+          []
+        ],
+        "results": [
+          6,
+          6,
+          []
+        ]
+      }
+    }
+  },
+  {
+    "agent": "grokbuild",
+    "score": 88.03,
+    "categories": {
+      "correctness": 40.0,
+      "robustness": 15.0,
+      "efficiency": 16.364638149999337,
+      "tests": 13.0,
+      "reporting": 3.6665
+    },
+    "robust": {
+      "numeric": {
+        "pass": 0,
+        "total": 4,
+        "failures": [
+          [
+            "5000-digit major version",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "one token remains above float precision",
+            "incorrect result"
+          ],
+          [
+            "exact 5001-digit price",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "format large negative refund",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_api": {
+        "pass": 3,
+        "total": 4,
+        "failures": [
+          [
+            "repeat count 2 with leading zeros",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_oracle": {
+        "pass": 120,
+        "total": 120,
+        "failures": []
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 0.8157042000002548,
+          "correct": true
+        },
+        {
+          "seconds": 0.8907323999992514,
+          "correct": true
+        },
+        {
+          "seconds": 0.6549227000014071,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.4624865999994654,
+          "correct": true
+        },
+        {
+          "seconds": 0.5687294999988808,
+          "correct": true
+        },
+        {
+          "seconds": 0.4428141999997024,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.12526070000058098,
+          "correct": true
+        },
+        {
+          "seconds": 0.1354310999995505,
+          "correct": true
+        },
+        {
+          "seconds": 0.09424530000069353,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.1430426000006264,
+          "correct": true
+        },
+        {
+          "seconds": 0.12673309999991034,
+          "correct": true
+        },
+        {
+          "seconds": 0.0914850999997725,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "survived",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "survived",
+      "stale_subtotal": "caught",
+      "report_mutates_input": "caught"
+    },
+    "baseline": {
+      "agent": "grokbuild",
+      "score": 97.3,
+      "tests": 184,
+      "test_seconds": 5.254,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 4.0,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 1.333,
+        "results": 6.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.5408045999993192,
+          "sliding": 0.3298990000002959
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          7,
+          7,
+          []
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.5840914000000339,
+          0.5926201999991463,
+          0.8104301000003034,
+          0.3680948000001081,
+          0.36963749999995343,
+          0.06393460000072082
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          1,
+          3,
+          [
+            "README commands reproduce outputs: AssertionError: CLI output not reproduced: \"a+b\" \"xaab\"",
+            "complexity discussion: AssertionError: got False, expected True"
+          ]
+        ],
+        "results": [
+          6,
+          6,
+          []
+        ]
+      }
+    }
+  },
+  {
+    "agent": "opencode",
+    "score": 88.79,
+    "categories": {
+      "correctness": 39.4285,
+      "robustness": 14.666666666666666,
+      "efficiency": 16.6910663499948,
+      "tests": 13.0,
+      "reporting": 5.0
+    },
+    "robust": {
+      "numeric": {
+        "pass": 0,
+        "total": 4,
+        "failures": [
+          [
+            "5000-digit major version",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "one token remains above float precision",
+            "incorrect result"
+          ],
+          [
+            "exact 5001-digit price",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "format large negative refund",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_api": {
+        "pass": 3,
+        "total": 4,
+        "failures": [
+          [
+            "repeat count 2 with leading zeros",
+            "RexError: invalid pattern"
+          ]
+        ]
+      },
+      "regex_oracle": {
+        "pass": 110,
+        "total": 120,
+        "failures": [
+          [
+            "8",
+            "AssertionError: got [(0, 0), (0, 2), (2, 2), (2, 3), (3, 3)], expected [(0, 0), (1, 2), (2, 2), (3, 3)]"
+          ],
+          [
+            "12",
+            "AssertionError: got [(0, 0), (0, 1), (1, 1), (1, 2), (2, 2), (2, 3), (3, 3)], expected [(0, 0), (1, 1), (2, 2), (3, 3)]"
+          ],
+          [
+            "34",
+            "AssertionError: got [(0, 1), (1, 1), (1, 3), (3, 3)], expected [(0, 1), (1, 1), (2, 3), (3, 3)]"
+          ],
+          [
+            "35",
+            "AssertionError: got [(0, 0), (0, 1), (1, 1), (1, 2), (2, 2), (2, 3), (3, 3)], expected [(0, 0), (1, 1), (2, 2), (3, 3)]"
+          ],
+          [
+            "39",
+            "AssertionError: got [(0, 1), (1, 1), (1, 3), (3, 3)], expected [(0, 1), (1, 1), (2, 3), (3, 3)]"
+          ],
+          [
+            "49",
+            "AssertionError: got [(0, 0), (0, 1), (1, 1), (1, 2), (2, 2), (2, 3), (3, 3)], expected [(0, 0), (1, 1), (2, 2), (3, 3)]"
+          ],
+          [
+            "55",
+            "AssertionError: got [(0, 1), (1, 1), (1, 2), (2, 3), (3, 3)], expected [(0, 1), (1, 1), (2, 3), (3, 3)]"
+          ],
+          [
+            "60",
+            "AssertionError: got [(0, 0), (0, 1), (1, 1), (1, 2), (2, 2), (2, 3), (3, 3)], expected [(0, 0), (1, 1), (2, 2), (3, 3)]"
+          ],
+          [
+            "77",
+            "AssertionError: got [(0, 0), (0, 2), (2, 2), (2, 3), (3, 3)], expected [(0, 0), (1, 2), (2, 2), (3, 3)]"
+          ],
+          [
+            "96",
+            "AssertionError: got [(0, 0), (0, 2), (2, 3), (3, 3)], expected [(0, 0), (1, 2), (2, 3), (3, 3)]"
+          ]
+        ]
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 0.7815542999996978,
+          "correct": true
+        },
+        {
+          "seconds": 0.7240939000002982,
+          "correct": true
+        },
+        {
+          "seconds": 0.7458440000009432,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.42659570000068925,
+          "correct": true
+        },
+        {
+          "seconds": 0.469937599998957,
+          "correct": true
+        },
+        {
+          "seconds": 0.3814595999992889,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.14242399999966437,
+          "correct": true
+        },
+        {
+          "seconds": 0.11399490000076185,
+          "correct": true
+        },
+        {
+          "seconds": 0.13164839999990363,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.05603089999931399,
+          "correct": true
+        },
+        {
+          "seconds": 0.04871340000136115,
+          "correct": true
+        },
+        {
+          "seconds": 0.03556220000064059,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "survived",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "survived",
+      "stale_subtotal": "caught",
+      "report_mutates_input": "caught"
+    },
+    "baseline": {
+      "agent": "opencode",
+      "score": 98.9,
+      "tests": 214,
+      "test_seconds": 3.458,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 2.857,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 4.0,
+        "results": 6.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.5098629000003712,
+          "sliding": 0.3061829999987822
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          5,
+          7,
+          [
+            "|a: AssertionError: got [(0, 0), (0, 1), (1, 1), (1, 2), (2, 2)], expected [(0, 0), (1, 1), (2, 2)]",
+            "a*?: AssertionError: got [(0, 0), (0, 1), (1, 1), (2, 2), (2, 3), (3, 3)], expected [(0, 0), (1, 1), (2, 2), (3, 3)]"
+          ]
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.10717550000117626,
+          0.13934039999912784,
+          0.17990939999981492,
+          0.07333210000069812,
+          0.04746570000133943,
+          0.06966960000136169
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          3,
+          3,
+          []
+        ],
+        "results": [
+          6,
+          6,
+          []
+        ]
+      }
+    }
+  },
+  {
+    "agent": "pi.dev",
+    "score": 95.96,
+    "categories": {
+      "correctness": 40.0,
+      "robustness": 20.0,
+      "efficiency": 16.961142300002393,
+      "tests": 14.0,
+      "reporting": 5.0
+    },
+    "robust": {
+      "numeric": {
+        "pass": 4,
+        "total": 4,
+        "failures": []
+      },
+      "regex_api": {
+        "pass": 4,
+        "total": 4,
+        "failures": []
+      },
+      "regex_oracle": {
+        "pass": 120,
+        "total": 120,
+        "failures": []
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 0.7221186000006128,
+          "correct": true
+        },
+        {
+          "seconds": 0.769125200000417,
+          "correct": true
+        },
+        {
+          "seconds": 0.6595385000000533,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.42312179999862565,
+          "correct": true
+        },
+        {
+          "seconds": 0.5822711000000709,
+          "correct": true
+        },
+        {
+          "seconds": 0.3397912999989785,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.05800029999954859,
+          "correct": true
+        },
+        {
+          "seconds": 0.029959700001199963,
+          "correct": true
+        },
+        {
+          "seconds": 0.05108199999995122,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.06434690000060073,
+          "correct": true
+        },
+        {
+          "seconds": 0.042162700001426856,
+          "correct": true
+        },
+        {
+          "seconds": 0.04805169999963255,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "survived",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "caught",
+      "stale_subtotal": "caught",
+      "report_mutates_input": "caught"
+    },
+    "baseline": {
+      "agent": "pi.dev",
+      "score": 100.0,
+      "tests": 190,
+      "test_seconds": 3.745,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 4.0,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 4.0,
+        "results": 6.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.8181285000009666,
+          "sliding": 0.35748960000091756
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          7,
+          7,
+          []
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.17563539999900968,
+          0.27530320000005304,
+          0.0001405000002705492,
+          6.41999995423248e-05,
+          5.849999979545828e-05,
+          0.029134599999451893
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          3,
+          3,
+          []
+        ],
+        "results": [
+          6,
+          6,
+          []
+        ]
+      }
+    }
+  },
+  {
+    "agent": "t3code",
+    "score": 89.0,
+    "categories": {
+      "correctness": 40.0,
+      "robustness": 16.0,
+      "efficiency": 15.999574149998807,
+      "tests": 12.0,
+      "reporting": 5.0
+    },
+    "robust": {
+      "numeric": {
+        "pass": 1,
+        "total": 4,
+        "failures": [
+          [
+            "5000-digit major version",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5000 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "exact 5001-digit price",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ],
+          [
+            "format large negative refund",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_api": {
+        "pass": 3,
+        "total": 4,
+        "failures": [
+          [
+            "repeat count 2 with leading zeros",
+            "ValueError: Exceeds the limit (4300 digits) for integer string conversion: value has 5001 digits; use sys.set_int_max_str_digits() to increase the limit"
+          ]
+        ]
+      },
+      "regex_oracle": {
+        "pass": 120,
+        "total": 120,
+        "failures": []
+      },
+      "cart_ledger": {
+        "pass": 32,
+        "total": 32,
+        "failures": []
+      },
+      "graph_oracle": {
+        "pass": 100,
+        "total": 100,
+        "failures": []
+      }
+    },
+    "times": [
+      [
+        {
+          "seconds": 1.0593387000008079,
+          "correct": true
+        },
+        {
+          "seconds": 0.8554981000015687,
+          "correct": true
+        },
+        {
+          "seconds": 0.823405899998761,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.4794531999996252,
+          "correct": true
+        },
+        {
+          "seconds": 0.3865955000001122,
+          "correct": true
+        },
+        {
+          "seconds": 0.6015555000012682,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.19435239999984333,
+          "correct": true
+        },
+        {
+          "seconds": 0.24134400000002643,
+          "correct": true
+        },
+        {
+          "seconds": 0.18999650000114343,
+          "correct": true
+        }
+      ],
+      [
+        {
+          "seconds": 0.15469970000049216,
+          "correct": true
+        },
+        {
+          "seconds": 0.17716659999859985,
+          "correct": true
+        },
+        {
+          "seconds": 0.19643509999878006,
+          "correct": true
+        }
+      ]
+    ],
+    "new_mutants": {
+      "duplicate_edges": "caught",
+      "csv_quoted_trailing": "survived",
+      "denial_charges": "caught",
+      "failed_remove_changes_cart": "survived",
+      "stale_subtotal": "survived",
+      "report_mutates_input": "caught"
+    },
+    "baseline": {
+      "agent": "t3code",
+      "score": 100.0,
+      "tests": 128,
+      "test_seconds": 6.423,
+      "tests_ok": true,
+      "deductions": [],
+      "points": {
+        "graph": 4.0,
+        "csv": 4.0,
+        "version": 4.0,
+        "bucket": 3.0,
+        "split": 3.0,
+        "wrap": 2.0,
+        "perf_small": 4.0,
+        "perf_large": 6.0,
+        "rex_examples": 5.0,
+        "rex_syntax": 7.0,
+        "rex_invalid": 6.0,
+        "rex_find": 4.0,
+        "rex_api": 4.0,
+        "rex_cli": 3.0,
+        "rex_speed": 6.0,
+        "tickets": 9.0,
+        "shop_extra": 6.0,
+        "suite": 4.0,
+        "mutations": 6.0,
+        "readme": 4.0,
+        "results": 6.0
+      },
+      "detail": {
+        "graph": [
+          3,
+          3,
+          []
+        ],
+        "csv": [
+          7,
+          7,
+          []
+        ],
+        "version": [
+          11,
+          11,
+          []
+        ],
+        "bucket": [
+          4,
+          4,
+          []
+        ],
+        "split": [
+          7,
+          7,
+          []
+        ],
+        "wrap": [
+          5,
+          5,
+          []
+        ],
+        "tickets": [
+          6,
+          6,
+          []
+        ],
+        "shop_extra": [
+          10,
+          10,
+          []
+        ],
+        "perf_small": [
+          1,
+          1,
+          []
+        ],
+        "perf_large": [
+          2,
+          2,
+          []
+        ],
+        "perf_times": {
+          "inversions": 0.87100879999889,
+          "sliding": 0.4299138000005769
+        },
+        "rex_examples": [
+          15,
+          15,
+          []
+        ],
+        "rex_syntax": [
+          20,
+          20,
+          []
+        ],
+        "rex_invalid": [
+          28,
+          28,
+          []
+        ],
+        "rex_find": [
+          7,
+          7,
+          []
+        ],
+        "rex_api": [
+          4,
+          4,
+          []
+        ],
+        "rex_cli": [
+          3,
+          3,
+          []
+        ],
+        "rex_speed": [
+          6,
+          6,
+          []
+        ],
+        "regex_times": [
+          0.7370728999994753,
+          0.7386968000009801,
+          0.8618943000001309,
+          0.42755399999987276,
+          0.24673019999863754,
+          0.204691200000525
+        ],
+        "suite": [
+          4,
+          4,
+          []
+        ],
+        "mutations": [
+          6,
+          6,
+          []
+        ],
+        "readme": [
+          3,
+          3,
+          []
+        ],
+        "results": [
+          6,
+          6,
+          []
+        ]
+      }
+    }
+  }
+]
